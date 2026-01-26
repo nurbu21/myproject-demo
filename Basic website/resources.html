@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - EduLearn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="resources.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>Edu<span>Learn</span></h1>
+                    </a>
+                </div>
+                <nav class="nav-menu">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="course.html">Courses</a></li>
+                        <li><a href="instructors.html">Instructors</a></li>
+                        <li><a href="resources.html" class="active">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <a href="courses.html" class="btn btn-primary">Enroll Now</a>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <div class="mobile-menu-header">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>Edu<span>Learn</span></h1>
+                    </a>
+                </div>
+                <div class="mobile-menu-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            <ul class="mobile-nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="instructors.html">Instructors</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-footer">
+                <a href="courses.html" class="btn btn-primary btn-block">Enroll Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Student Resources</h1>
+                    <p>Access study materials, guides, and helpful resources to enhance your learning experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Tabs -->
+        <section class="resources-tabs">
+            <div class="container">
+                <div class="tabs-container">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="study-materials">Study Materials</button>
+                        <button class="tab-btn" data-tab="video-tutorials">Video Tutorials</button>
+                        <button class="tab-btn" data-tab="ebooks">E-Books</button>
+                        <button class="tab-btn" data-tab="tools">Tools & Software</button>
+                    </div>
+                    
+                    <!-- Study Materials Tab -->
+                    <div class="tab-content active" id="study-materials">
+                        <div class="resources-grid">
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <div class="resource-content">
+                                    <span class="resource-category">Web Development</span>
+                                    <h3>HTML & CSS Cheat Sheet</h3>
+                                    <p class="resource-description">Quick reference guide for HTML tags and CSS properties</p>
+                                    <p>This comprehensive cheat sheet covers all essential HTML elements and CSS properties you'll need for web development projects.</p>
+                                    <a href="#" class="btn btn-primary btn-block"><i class="fas fa-download"></i> Download PDF</a>
+                                </div>
+                            </div>
+                            
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <div class="resource-content">
+                                    <span class="resource-category">Data Science</span>
+                                    <h3>Python for Data Analysis</h3>
+                                    <p class="resource-description">Guide to using Python libraries for data manipulation</p>
+                                    <p>Learn how to use NumPy, Pandas, and Matplotlib for effective data analysis and visualization in Python.</p>
+                                    <a href="#" class="btn btn-primary btn-block"><i class="fas fa-download"></i> Download PDF</a>
+                                </div>
+                            </div>
+                            
+                            <div class="resource-card">
+                                <div class="resource-icon">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <div class="resource-content">
+                                    <span class="resource-category">UX/UI Design</span>
+                                    <h3>Design Principles Guide</h3>
+                                    <p class="resource-description">Fundamentals of effective visual design</p>
+                                    <p>Explore key design principles including contrast, repetition, alignment, and proximity with practical examples.</p>
+                                    <a href="#" class="btn btn-primary btn-block"><i class="fas fa-download"></i> Download PDF</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Video Tutorials Tab -->
+                    <div class="tab-content" id="video-tutorials">
+                        <div class="video-grid">
+                            <div class="video-card">
+                                <div class="video-container">
+                                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Introduction to Web Development" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                </div>
+                                <div class="video-content">
+                                    <h3>Introduction to Web Development</h3>
+                                    <p class="video-author">By Dr. Sarah Johnson • 45 minutes</p>
+                                    <p>This comprehensive introduction covers the fundamentals of web development, including HTML, CSS, and JavaScript basics.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="video-card">
+                                <div class="video-container">
+                                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Data Science Workflow" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                </div>
+                                <div class="video-content">
+                                    <h3>Data Science Workflow</h3>
+                                    <p class="video-author">By Prof. Michael Chen • 60 minutes</p>
+                                    <p>Learn the end-to-end process of a data science project, from data collection to model deployment.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="video-card">
+                                <div class="video-container">
+                                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="UX Research Methods" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                </div>
+                                <div class="video-content">
+                                    <h3>UX Research Methods</h3>
+                                    <p class="video-author">By Emily Rodriguez • 55 minutes</p>
+                                    <p>Discover various user research methods and when to apply them in your design process.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="video-card">
+                                <div class="video-container">
+                                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Digital Marketing Strategy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                                </div>
+                                <div class="video-content">
+                                    <h3>Digital Marketing Strategy</h3>
+                                    <p class="video-author">By James Wilson • 50 minutes</p>
+                                    <p>Learn how to create an effective digital marketing strategy for your business or personal brand.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- E-Books Tab -->
+                    <div class="tab-content" id="ebooks">
+                        <div class="ebooks-grid">
+                            <div class="ebook-card">
+                                <div class="ebook-cover">
+                                    <div class="ebook-title">Modern JavaScript</div>
+                                </div>
+                                <div class="ebook-content">
+                                    <h3>Modern JavaScript: From Fundamentals to Advanced</h3>
+                                    <p class="ebook-author">By Dr. Sarah Johnson</p>
+                                    <p>A comprehensive guide to modern JavaScript programming techniques and best practices.</p>
+                                    <span class="ebook-category">Web Development</span>
+                                    <a href="#" class="btn btn-primary btn-block">Read Now</a>
+                                </div>
+                            </div>
+                            
+                            <div class="ebook-card">
+                                <div class="ebook-cover">
+                                    <div class="ebook-title">Data Science Handbook</div>
+                                </div>
+                                <div class="ebook-content">
+                                    <h3>The Data Science Handbook</h3>
+                                    <p class="ebook-author">By Prof. Michael Chen</p>
+                                    <p>Essential concepts, techniques, and tools for aspiring data scientists.</p>
+                                    <span class="ebook-category">Data Science</span>
+                                    <a href="#" class="btn btn-primary btn-block">Read Now</a>
+                                </div>
+                            </div>
+                            
+                            <div class="ebook-card">
+                                <div class="ebook-cover">
+                                    <div class="ebook-title">UX Design Process</div>
+                                </div>
+                                <div class="ebook-content">
+                                    <h3>The UX Design Process: A Practical Guide</h3>
+                                    <p class="ebook-author">By Emily Rodriguez</p>
+                                    <p>Step-by-step guide to the UX design process from research to implementation.</p>
+                                    <span class="ebook-category">UX/UI Design</span>
+                                    <a href="#" class="btn btn-primary btn-block">Read Now</a>
+                                </div>
+                            </div>
+                            
+                            <div class="ebook-card">
+                                <div class="ebook-cover">
+                                    <div class="ebook-title">Digital Marketing</div>
+                                </div>
+                                <div class="ebook-content">
+                                    <h3>Digital Marketing in the Age of Social Media</h3>
+                                    <p class="ebook-author">By James Wilson</p>
+                                    <p>Strategies for effective digital marketing in today's social media landscape.</p>
+                                    <span class="ebook-category">Marketing</span>
+                                    <a href="#" class="btn btn-primary btn-block">Read Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools & Software Tab -->
+                    <div class="tab-content" id="tools">
+                        <div class="tools-grid">
+                            <div class="tool-card">
+                                <div class="tool-content">
+                                    <span class="tool-category">Web Development</span>
+                                    <h3>Visual Studio Code</h3>
+                                    <p class="tool-description">Powerful code editor for web development</p>
+                                    <p>A lightweight but powerful source code editor that runs on your desktop and is available for Windows, macOS, and Linux.</p>
+                                    <div class="tool-features">
+                                        <h4>Recommended Extensions:</h4>
+                                        <ul>
+                                            <li>ESLint</li>
+                                            <li>Prettier</li>
+                                            <li>Live Server</li>
+                                        </ul>
+                                    </div>
+                                    <a href="https://code.visualstudio.com/" target="_blank" class="btn btn-primary btn-block"><i class="fas fa-external-link-alt"></i> Download</a>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-card">
+                                <div class="tool-content">
+                                    <span class="tool-category">Data Science</span>
+                                    <h3>Jupyter Notebook</h3>
+                                    <p class="tool-description">Interactive computing environment for data analysis</p>
+                                    <p>An open-source web application that allows you to create and share documents containing live code, equations, visualizations, and narrative text.</p>
+                                    <div class="tool-features">
+                                        <h4>Key Features:</h4>
+                                        <ul>
+                                            <li>Interactive code execution</li>
+                                            <li>Rich media output</li>
+                                            <li>Markdown support</li>
+                                        </ul>
+                                    </div>
+                                    <a href="https://jupyter.org/" target="_blank" class="btn btn-primary btn-block"><i class="fas fa-external-link-alt"></i> Download</a>
+                                </div>
+                            </div>
+                            
+                            <div class="tool-card">
+                                <div class="tool-content">
+                                    <span class="tool-category">UX/UI Design</span>
+                                    <h3>Figma</h3>
+                                    <p class="tool-description">Collaborative interface design tool</p>
+                                    <p>A cloud-based design tool that enables collaborative interface design, prototyping, and code generation.</p>
+                                    <div class="tool-features">
+                                        <h4>Key Features:</h4>
+                                        <ul>
+                                            <li>Real-time collaboration</li>
+                                            <li>Interactive prototyping</li>
+                                            <li>Design systems</li>
+                                        </ul>
+                                    </div>
+                                    <a href="https://www.figma.com/" target="_blank" class="btn btn-primary btn-block"><i class="fas fa-external-link-alt"></i> Sign Up</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Study Tips -->
+        <section class="study-tips">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Effective Study Tips</h2>
+                    <p>Maximize your learning potential with these proven study techniques.</p>
+                </div>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h3>Spaced Repetition</h3>
+                        <p>Instead of cramming all at once, space out your study sessions over time. This technique helps move information from short-term to long-term memory.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>Active Recall</h3>
+                        <p>Test yourself on the material rather than passively reviewing it. Try to recall information without looking at your notes to strengthen memory connections.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>The Pomodoro Technique</h3>
+                        <p>Work in focused 25-minute intervals followed by 5-minute breaks. After four intervals, take a longer 15-30 minute break to maintain productivity.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>Teach What You Learn</h3>
+                        <p>Explaining concepts to others (even if imaginary) helps solidify your understanding and identify knowledge gaps.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>Mind Mapping</h3>
+                        <p>Create visual diagrams that connect related concepts. This helps with understanding relationships between ideas and improves recall.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <h3>Practice Projects</h3>
+                        <p>Apply what you've learned by working on real-world projects. Practical application reinforces theoretical knowledge and builds portfolio pieces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Calendar -->
+        <section class="academic-calendar">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Academic Calendar</h2>
+                    <p>Important dates for the upcoming academic year.</p>
+                </div>
+                <div class="table-responsive">
+                    <table class="calendar-table">
+                        <thead>
+                            <tr>
+                                <th>Event</th>
+                                <th>Date</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="event-name">Summer Term Registration</td>
+                                <td>May 1-15, 2025</td>
+                                <td>Registration period for summer term courses</td>
+                            </tr>
+                            <tr>
+                                <td class="event-name">Summer Term Begins</td>
+                                <td>June 1, 2025</td>
+                                <td>First day of summer term classes</td>
+                            </tr>
+                            <tr>
+                                <td class="event-name">Independence Day Holiday</td>
+                                <td>July 4, 2025</td>
+                                <td>No classes - campus closed</td>
+                            </tr>
+                            <tr>
+                                <td class="event-name">Summer Term Ends</td>
+                                <td>August 15, 2025</td>
+                                <td>Last day of summer term classes</td>
+                            </tr>
+                            <tr>
+                                <td class="event-name">Fall Term Registration</td>
+                                <td>August 1-20, 2025</td>
+                                <td>Registration period for fall term courses</td>
+                            </tr>
+                            <tr>
+                                <td class="event-name">Fall Term Begins</td>
+                                <td>September 1, 2025</td>
+                                <td>First day of fall term classes</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <h2>Edu<span>Learn</span></h2>
+                    </div>
+                    <p>EduLearn is a leading e-learning platform offering high-quality courses taught by industry experts. Transform your career with our comprehensive learning resources.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="course.html">Courses</a></li>
+                        <li><a href="instructors.html">Instructors</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Course Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="course.html">Web Development</a></li>
+                        <li><a href="course.html">Data Science</a></li>
+                        <li><a href="course.html">UX/UI Design</a></li>
+                        <li><a href="course.html">Digital Marketing</a></li>
+                        <li><a href="course.html">Mobile Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <span>Address:</span>
+                            <p>123 Education Street, Learning City, ED 12345</p>
+                        </li>
+                        <li>
+                            <span>Phone:</span>
+                            <p>+1 (555) 123-4567</p>
+                        </li>
+                        <li>
+                            <span>Email:</span>
+                            <p>info@edulearn.com</p>
+                        </li>
+                        <li>
+                            <span>Hours:</span>
+                            <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduLearn. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="resources.js"></script>
+</body>
+</html>

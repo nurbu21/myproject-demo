@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Time Table</title>
+    <style>
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 30px auto;
+            border: 2px solid black;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+            background-color: white; /* Ensuring all cells are white */
+        }
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            background-color: white; /* White background for the header too */
+        }
+        .red-text {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <th colspan="4" class="title">TIME TABLE</th>
+    </tr>
+    <tr>
+        <th>I 8:00 – 9:00</th>
+        <th>II 9:00 – 10:00</th>
+        <th class="red-text">10:00 – 10:30</th> <!-- Time for BREAK in red -->
+        <th>III 10:30 – 11:30</th>
+    </tr>
+    <tr>
+        <td>EC3122</td>
+        <td>EC3105</td>
+        <td class="red-text" rowspan="2">BREAK</td> <!-- BREAK in red -->
+        <td>EC3127</td>
+    </tr>
+    <tr>
+        <td>EC3122</td>
+        <td>EC3105</td>
+        <td>EC3127</td>
+    </tr>
+</table>
+
+</body>
+</html>
